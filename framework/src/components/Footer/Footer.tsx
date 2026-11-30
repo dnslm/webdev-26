@@ -23,7 +23,7 @@ export function Footer() {
                     label="Яндекс Почта"
                 />
                 <FooterLink
-                    href="https://t.me/@toasterrrrrrrrr"
+                    href="https://t.me/toasterrrrrrrrr"
                     icon={telegramIcon}
                     label="Telegram"
                     external
